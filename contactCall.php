@@ -85,7 +85,8 @@ if(isset($_POST['action'])) {
 				$phm->Port = 587; 
 				$phm->Host = ($news['met']=='gmail'?'smtp.gmail.com':$news['gmh']); // 'smtp.gmail.com'...
 				$phm->Username = $news['gma'];
-				$phm->Password = utf8_encode($news['gmp']);
+				//$phm->Password = utf8_encode($news['gmp']);
+				$phm->Password = mb_convert_encoding($news['gmp'], 'UTF-8', 'Windows-1252');
 			}
 			if($l>10 && $phm->send()) {
 				if(!$happy) echo T_('OK');

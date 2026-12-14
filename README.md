@@ -40,6 +40,7 @@ This contactMailTemplate.php should create the HTML email content : $msgH. It wi
 
 ### Versions ###
 
+* 1.7.1 - 14/12/2026 : Fix deprecated in PHP
 * 1.7 - 24/09/2024 : Send email via SMTP if Newsletter plugin is SMTP
 * 1.6 - 07/10/2020 : Admin can reply to email field if exists. User reply to Admin (no change).
 * 1.5 - 24/03/2020 : Master mode
